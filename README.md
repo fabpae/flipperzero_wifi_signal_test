@@ -1,9 +1,10 @@
-# flipperzero_wifi_signal_test
-# Wifi_signal_test  A compact Flipper Zero External Application (`.fap`) for monitoring Wi-Fi signal strength (RSSI) over UART (`115200` baud) paired with an external ESP32 / WiFi Marauder board. The UI follows a clean, Flipper-style menu and list layout with inverted selection bars, a scrollbar, and straightforward navigation.
-
 # Wifi_signal_test
 
-A compact Flipper Zero External Application (`.fap`) for monitoring Wi-Fi signal strength (RSSI) over UART (`115200` baud) paired with an external ESP32 / WiFi Marauder board. The UI follows a clean, Flipper-style menu and list layout with inverted selection bars, a scrollbar, and straightforward navigation.
+A compact Flipper Zero External Application (`.fap`) for monitoring Wi-Fi signal strength (RSSI) over UART (`115200` baud) designed for the **Flipper Zero Wi-Fi Devboard** running WiFi Marauder firmware. The UI follows a clean, Flipper-style menu and list layout with inverted selection bars, a scrollbar, and straightforward navigation.
+
+## Target Hardware
+
+* **Flipper Zero** + **Flipper Zero Wi-Fi Devboard** (ESP32-S2 with WiFi Marauder firmware over UART at `115200` baud).
 
 ## Features
 
